@@ -1,6 +1,6 @@
 # Hi, I'm Syed Ali Fathima! 👋
 
-### Aspiring Data Analyst
+### Data Analyst
 
 I am an aspiring Data Analyst with a background in Electronics and Communication Engineering and training in data analytics.
 
